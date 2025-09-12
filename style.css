@@ -39,7 +39,6 @@ height: 40px;
 
 /* content */
 .content{
-  background: url("https://1.bp.blogspot.com/-vgE15HTMoYg/XSdgsKB--_I/AAAAAAABpD4/m8bewXZg2-gyKZc6cF2H_9-Z_DdlVZhMwCLcBGAs/s1600/hihi2-2018-02-12_11-26-57_052854.jpg") no-repeat center center/cover;
   height: 90vh;
   color: #fff;
   display: flex;
@@ -48,7 +47,17 @@ height: 40px;
   text-align: center;
 
 }
-
+.content-image{
+  width: 100%;
+  height: 400px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.content-image:hover{
+ transform: scale(1.05);
+ transition: 0.6s;
+  background-color: #004d00;
+}
 
 .content h1 {
   font-size: 50px;
@@ -104,7 +113,7 @@ height: 40px;
 }
 
 .product-card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-50px);
 }
 
 .product-card img {
@@ -168,6 +177,44 @@ footer {
   border-top: 1px solid #444;
   padding-top: 15px;
   font-size: 14px;
+}
+/* about page */
+.about-image {
+  width: 100%;
+  height: auto;
+  padding: 20px;
+  height: 400px;
+}
+.brand{
+  text-align: center;
+  padding: 20px;
+  margin: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  background-color: #333;
+  color: green;
+  
+}  
+.about-image2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  margin: 20px;
+  background-color: white;
+  height: 100px;
+  width: 150px;
+}
+.about-image2 img{
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+}
+.about-image2:hover{
+  transform: scale(1.05);
+  transition: 0.6s;
+  background-color: #004d00;
 }
 .aboutus {
   text-align: center;
